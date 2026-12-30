@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --newsprint: #efece2;
+  --paper: #f9f7f1;
+  --ink: #161614;
+  --denim: #2b4b72;
+  --crimson: #b93125;
+  --mustard: #c98d1d;
+  --olive: #36593b;
+  --muted: #625f57;
+}
+
+@theme inline {
+  --color-newsprint: var(--newsprint);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-denim: var(--denim);
+  --color-crimson: var(--crimson);
+  --color-mustard: var(--mustard);
+  --color-olive: var(--olive);
+  --font-display: var(--font-archivo-black), Impact, sans-serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--newsprint);
+  color: var(--ink);
+}
+
+body {
+  background: var(--newsprint);
+  color: var(--ink);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.halftone {
+  background-image: radial-gradient(rgba(22, 22, 20, 0.1) 0.85px, transparent 0.85px);
+  background-size: 12px 12px;
+}
+
+.double-rule {
+  border-top: 3px double #161614;
+  border-bottom: 3px double #161614;
+}
+
+.tape-strip {
+  background: rgba(235, 224, 184, 0.82);
+  border: 1px solid rgba(22, 22, 20, 0.12);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.rubber-stamp {
+  border: 2px solid currentColor;
+  transform: rotate(-5deg);
+  letter-spacing: 0.14em;
+}
